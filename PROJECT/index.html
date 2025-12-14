@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AE ACADEMY</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <!-- INITIAL LOADING VIDEO (5 seconds) -->
+    <div id="loadingVideo">
+        <div class="loading-video-container">
+            <video class="loading-video" autoplay muted playsinline>
+                <source src="video.mp4" type="video/mp4">
+                Badal navigateur bch tfrg.
+            </video>
+        </div>
+        <div class="loading-text">AE ACADEMY</div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div id="mainContent">
+        <!-- CENTERED TITLE -->
+        <div class="page-title">
+            <h1 class="main-title">F2026 Ghadi Tbdl L7ayat Dyalk F 12 Chhar
+                3lach Ghadi T9ddar Tdir Lflouss Online Hssan Mn Koli Chi</h1>
+            <p class="subtitle">📌 Machi khassek diploma… machi khassek capital… khassek ghir tbda </p>
+        </div>
+
+        <!-- MAIN CONTENT WRAPPER -->
+        <div class="content-wrapper">
+            <!-- VIDEO SECTION -->
+            <div class="video-section">
+                <div class="youtube-video-container">
+                    <iframe id="youtubeVideo" src="https://www.youtube.com/embed/5VEbkyjuaho?autoplay=0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+
+            <!-- SIDEBAR INFO -->
+            <div class="info-sidebar">
+                <h2 class="info-title"><i class="fas fa-chart-line"></i> 3lach ntfrj fhad video?</h2>
+                <ul class="info-list">
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Tahlil marche f 2026:</strong>
+                            <span>Ghadi tfham fin ghadi le marché f 2025 w kifach tfollowi les trends qbel ma
+                                ybdaou.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Strategies najha b 80%:</strong>
+                            <span>DMéthodes mjarbine bach tzid chances dyalk f profit w t3ref mniin tdkhol w mniin
+                                tkhrej.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Kfch thmi capital dyalk:</strong>
+                            <span>L’importance dyal protect l’capital dyalk w t9llal maximum de risques</span>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Mn 0$/Chhar ->300$/Chhar :</strong>
+                            <span>Katwsselk l’info w les opportunités qbel bzf dyal traders.</span>
+                        </div>
+                    </li>
+                    <li>
+
+                </ul>
+
+                <!-- ACCESS BUTTON IN SIDEBAR -->
+                <div class="access-button-sidebar">
+                    <button class="access-btn-sidebar" id="accessButtonSidebar" onclick="openPopup()">
+                        <i class="fas fa-lock-open"></i> BDA DABA
+                    </button>
+                    <p class="privacy-note">
+                        <i class="fas fa-shield-alt"></i> Your information is secure and will never be shared
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#"><i class="fas fa-lock"></i> Privacy Policy</a>
+                <a href="#"><i class="fas fa-file-contract"></i> Terms of Service</a>
+                <a href="#"><i class="fas fa-exclamation-circle"></i> Disclaimer</a>
+                <a href="#"><i class="fas fa-envelope"></i> Contact Us</a>
+            </div>
+            <p class="footer-disclaimer">
+                Trading fih risk kbir dyal loss w ma shi mnasib lkolchi. Qimat investments t9dar t-tla3 w t-hbat, w
+                b-sbab hadchi mumkin clients ykhassro aktar men capital li dkhlo bih. Past performance ma katdmench
+                future results
+            </p>
+            <p class="copyright">
+                &copy; 2025 AE ACADEMY. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- POPUP FORM -->
+    <div id="popup">
+        <div class="popup-content" id="popupContent">
+            <div class="popup-header">
+                <h2>3amar les infos dyalk bch tkml video</h2>
+            </div>
+
+            <form id="registrationForm">
+                <div class="form-group">
+                    <label for="name"><i class="fas fa-user"></i>smiya</label>
+                    <input id="name" name="name" type="text" placeholder="Amine tamir" required />
+                    <div class="error-message" id="nameError"> smiya kamla</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email"><i class="fas fa-envelope"></i> Email </label>
+                    <input id="email" name="email" type="email" placeholder="ahmad@example.com" required />
+                    <div class="error-message" id="emailError">email address</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="wa"><i class="fab fa-whatsapp"></i> WhatsApp Number</label>
+                    <input id="wa" name="wa" type="tel" placeholder="06********" required />
+                    <div class="error-message" id="waError">Veuillez entrer un numéro Maroc valide (06xxxxxxxx ou
+                        07xxxxxxxx)</div>
+                </div>
+
+                <button type="submit" class="submit-btn" id="submitFormBtn">
+                    <i class="fas fa-rocket"></i> Send
+                </button>
+            </form>
+
+            <p style="margin-top: 20px; color: #aaa; font-size: 0.85rem; line-height: 1.5;">
+                <i class="fas fa-lock"></i> We respect your privacy. Your information will never be shared with third
+                parties.
+            </p>
+        </div>
+    </div>
+
+    <!-- NOTIFICATION -->
+    <div id="notification" class="notification"></div>
+
+    <!-- WHATSAPP BUTTON -->
+    <a href="https://wa.me/212669555184?text=%D8%B3%D9%84%D8%A7%D9%85%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D9%83%D9%88%D9%86%20%D9%85%D8%B9%D8%A7%D9%83%D9%85%20%D9%81%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9"
+        target="_blank" class="whatsapp-btn" title="Contact Support on WhatsApp">
+        <span class="whatsapp-tooltip">Chat with us</span>
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
